@@ -61,6 +61,6 @@ Gender is evenly split: 27,496 male and 27,470 female, with near-identical reven
 - Review pricing for long stays: Bills do not rise with the number of days. Check whether contracts are flat-fee per case; if so, either shorten stays or negotiate per-day components for stays beyond a threshold.
 - Plan around the elderly: People over 50 are more than half of admissions and the elderly are the largest single group. Invest in geriatric care, chronic-disease management and preventive outpatient programmes to reduce unplanned admissions.
 - Find new sources of growth: Revenue has been flat since 2020. Options are more elective volume, higher-value service lines, and better rates at renewal. UnitedHealthcare has the lowest average bill and is the first contract to review.
-- Audit billing: Investigate the 316 bills under $1,000 and the 106 missing amounts, and check why cancer care bills less than every other condition.
+- Audit billing: Investigate the 316 bills under R1,000 and the 106 missing amounts, and check why cancer care bills less than every other condition.
 
 
